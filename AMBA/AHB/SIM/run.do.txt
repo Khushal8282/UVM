@@ -1,0 +1,6 @@
+vlib work
+vlog ../ENV/ahb_interface.sv ../TEST/ahb_package.sv ../TOP/ahb_top.sv +incdir+../ENV +incdir+../Master_agent +incdir+../slave_agent +incdir+../TEST
+vsim -novopt ahb_top
+#run 0ns
+do wave.do
+run -all 
